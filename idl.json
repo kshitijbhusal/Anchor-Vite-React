@@ -1,0 +1,54 @@
+{
+    "version": "0.1.0",
+    "name": "todo_program",
+    "instructions": [
+        {
+            "name": "createTodo",
+            "accounts": [
+                {
+                    "name": "todoAccount",
+                    "isMut": true,
+                    "isSigner": false
+                },
+                {
+                    "name": "signer",
+                    "isMut": true,
+                    "isSigner": true
+                },
+                {
+                    "name": "systemProgram",
+                    "isMut": false,
+                    "isSigner": false
+                }
+            ],
+            "args": [
+                {
+                    "name": "title",
+                    "type": "string"
+                },
+                {
+                    "name": "task",
+                    "type": "string"
+                }
+            ]
+        }
+    ],
+    "accounts": [
+        {
+            "name": "Todo",
+            "type": {
+                "kind": "struct",
+                "fields": [
+                    {
+                        "name": "title",
+                        "type": "string"
+                    },
+                    {
+                        "name": "task",
+                        "type": "string"
+                    }
+                ]
+            }
+        }
+    ]
+}
